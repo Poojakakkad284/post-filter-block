@@ -1,0 +1,68 @@
+.pfb-post-list {
+    margin: 0 0 1.5em;
+}
+
+/* Grid list */
+.pfb-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-gap: 18px;
+    align-items: start;
+}
+
+/* Column variants */
+.pfb-columns-1 .pfb-list {
+    grid-template-columns: 1fr;
+}
+
+.pfb-columns-2 .pfb-list {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.pfb-columns-3 .pfb-list {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.pfb-columns-4 .pfb-list {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.pfb-item {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+}
+
+.pfb-thumb {
+    margin-bottom: 12px;
+}
+
+.pfb-thumb img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.pfb-item-body {
+    flex: 1 1 auto;
+}
+
+.pfb-title {
+    margin: 0 0 0.5em;
+    font-size: 1.1em;
+}
+
+.pfb-excerpt {
+    color: #444;
+    margin-bottom: 8px;
+}
+
+.pfb-meta {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: auto;
+}

@@ -1,0 +1,43 @@
+.pfb-block-editor .pfb-editor-preview {
+    padding: 12px;
+    border: 1px dashed #ddd;
+    background: #fafafa;
+}
+
+.pfb-preview-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-gap: 16px;
+}
+
+.pfb-preview-item {
+    background: #fff;
+    padding: 8px;
+    border: 1px solid #eee;
+}
+
+.pfb-preview-thumb img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* Column variants for editor preview */
+.pfb-preview-list.pfb-columns-1 {
+    grid-template-columns: 1fr;
+}
+
+.pfb-preview-list.pfb-columns-2 {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.pfb-preview-list.pfb-columns-3 {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.pfb-preview-list.pfb-columns-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
